@@ -1,0 +1,10 @@
+Artificial Intelligence (AI) is the simulation of human intelligence in machines.
+Machine Learning is a subset of AI that allows systems to learn from data.
+Deep Learning is a subset of Machine Learning that uses neural networks with many layers.
+Large Language Models (LLMs) are deep learning models trained on massive text datasets.
+RAG stands for Retrieval Augmented Generation. It combines a retrieval system with a language model.
+In RAG, documents are split into chunks and stored as vectors in a vector database.
+When a user asks a question, the question is converted to a vector and similar chunks are retrieved.
+The retrieved chunks are passed to the LLM as context to generate an accurate answer.
+ChromaDB is a vector database used to store and retrieve embeddings.
+Sentence Transformers is a library used to convert text into vector embeddings.
